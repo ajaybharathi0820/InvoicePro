@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "InvoicePro",
+    "slug": "invoicepro",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.arputham.invoicepro",
+      "versionCode": 2
+    },
+    "web": {},
+    "extra": {
+      "eas": {
+        "projectId": "1356779c-e268-4bef-8419-ea4e0b741642"
+      }
+    },
+    "platforms": ["ios", "android", "web"]
+  }
+}
